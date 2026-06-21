@@ -1,0 +1,5 @@
+local plr = game:GetService("Players").LocalPlayer
+local char = plr.Character
+char.Humanoid.WalkSpeed = 120
+char.Humanoid.JumpPower = 200
+print("Speed activated by AmbaGpt~ 💕")
